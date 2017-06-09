@@ -15,4 +15,6 @@ printed:
   * build_version - Build version from manifest
   * app_version - Major and monior version from manifest (eg. 1.0)
 
+Command needs to have a [[ source option | Core#source-options ]] as well.
+
     $ roku --print root_dir --working
