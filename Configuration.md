@@ -34,6 +34,10 @@ The following are default configuration options:
  * projects.<project_id>.directory: full path of the git repository the houses
     the roku app
  * projects.<project_id>.app_name: Name used when packaging the app
+ * projects.<project_id>.folders: Array of folders to including when building.
+ * projects.<project_id>.files: Array of files to including when building.
+ * projects.<project_id>.excludes: Array of file to be excluded when packaging
+    or building.
  * projects.<project_id>.stage_method: Which method to use for switching app
     stages (git or script)
  * projects.<project_id>.stages: a hash of stage objects
@@ -59,9 +63,18 @@ The following are default configuration options:
  * keys.<key_id>.keyed_pkg: path to a pkg file that has been signed
  * keys.<key_id>.password: password for the signed pkg
 
+## Input Mapping
+
 The "input_mappings" section is optional but will allow you to override
 the default input mappings. In the section each key is a key press code. The
 value is a array with the desired command to run and a human readable key name.
 To see the key press code for a specific key the --navigate command can be run
 with the --debug option on to see a print out of all the keys pressed.
+
+## Excludes
+
+The configuration provides an excludes parameter. This allows you to define
+paths that will not be included when building or packaging but included
+when sideloading. A use for this could be a configuration file that is normally
+hosted but you do not want to update the hosted file every time you sideload.
 
