@@ -24,7 +24,8 @@ The configuration is also validated every time a command is run.
 
 ### Update Manifest
 
-*Requires Source*
+**Requires Source**
+
 Increments the build version in the manifest file. Supports two types of build
 version.
 
@@ -39,7 +40,8 @@ correct increment method based ont he current format of the buld number.
 
 ### Do Stage
 
-*Requires Source*
+**Requires Source**
+
 This command will perform the staging action. Any commands that require staging
 will do this automatically. This command is avaiable for scripting purposes.
 
@@ -47,7 +49,8 @@ will do this automatically. This command is avaiable for scripting purposes.
 
 ### Do Unstage
 
-*Requires Source*
+**Requires Source**
+
 This command will perform the unstagg action. Any commands that require staging
 will do this automatically when finished. This command is avaiable for
 scripting purposes.
