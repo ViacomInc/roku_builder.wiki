@@ -9,10 +9,10 @@ used on its own will copy the example configuration from the gems root directory
 
     $ roku --configure
 
-Using the [[ config path | Config Path ]] option will change the location that
+Using the [[ config path | Core#config-path ]] option will change the location that
 the example config is copied to.
 
-Using the [[ edit params | Edit Params]] will allow you to change config values
+Using the [[ Core#edit-params]] will allow you to change config values
 while configuring.
 
 ### Validate
@@ -61,7 +61,7 @@ scripting purposes.
 #### Edit Params
 
 Allows for the config file up be updated. Can only be used with the
-[[ Configure ]] command.
+[[ Core#configure ]] command.
 
     $ roku --configure --edit 'ip:192.168.1.100'
 
