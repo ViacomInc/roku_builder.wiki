@@ -88,6 +88,6 @@ command to the device and open up the screen.
 
 ### Screens
 
-Print all know secret screens.
+Print all know secret screens and the kee compinations to open them.
 
     $ roku --screens

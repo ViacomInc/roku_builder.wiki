@@ -14,6 +14,8 @@ the device before packaging.
 
     $ roku --package --stage production
 
+Adding the `--verbose` option will cause the command to print out the path of the pkg.
+
 ### Key
 
 **Requires Source and Device**
