@@ -11,7 +11,7 @@ profile port. The port can be selected by passing one of the following arguments
 to the command:
 
   * main
-  * profile
+  * profiler
 
 The monitor will continue monitoring the telnet port until you enter "q".
 Pressing `ctrl + c` will send the stop command to the roku to start the
