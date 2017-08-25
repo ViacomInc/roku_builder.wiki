@@ -75,6 +75,5 @@ with the --debug option on to see a print out of all the keys pressed.
 
 The configuration provides an excludes parameter. This allows you to define
 paths that will not be included when building or packaging but included
-when sideloading. A use for this could be a configuration file that is normally
-hosted but you do not want to update the hosted file every time you sideload.
-
+when sideloading. A use for this could be a documentation that is nested in your app
+but that roku will not allow to be included.
