@@ -57,6 +57,48 @@ The following are default configuration options:
     that has been signed
  * projects.<project_id>.stages.<stage_id>.key.password: password for the signed pkg
 
+## Repeatable Stages
+
+If you have a group of stages, or several groups of stages, that just have small
+changes, you can set them up using the repeat block in the stages object. To create
+repeatable stages you need to create an object inside the stages object. It must
+have a key that starts with '!repeat'. This object must have two keys named 'for'
+and 'stages'. The value for 'for' needs to be an array of strings that represent
+a key for each group of stages. The objects in 'stages' will be repeated for each
+key in 'for'. The keys for each object in 'stages' must include the string '{key}'
+somewhere. If not then they will be overwritten for each successive key. The
+string '{key}' can also be included anywhere else in the stage and it will be
+replaced with the key in the 'for' array.
+
+Example:
+
+```
+{
+  "projects":{
+    "p1": {
+      "stages": {
+        "!repeat_a": {
+          "for": ["a", "b"],
+          "stages": {
+            "{key}-prod": {
+              "branch": "{key}-prod",
+              "key": "{key}-prod"
+            },
+            "{key}-dev": {
+              "branch": "{key}-dev",
+              "key": "{key}-dev"
+            }
+          }
+        }
+      }
+    }
+  }
+}
+```
+
+The above example will create 4 stages "a-prod", "a-dev", "b-prod", "b-dev". Each
+with the appropriate branch and key.
+
 ## Key Configuration
 
  * keys.key_dir: optional directory that all keys are relative to
