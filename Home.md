@@ -36,6 +36,8 @@ Default plugins are listed below with the functions that they provide.
    * Get statistics about scene graph channel
  * [[ Scripter ]]
    * Print various project information
+ * [[ Aanlyzer ]]
+   * Run basic static analysis on a project
  * [[ Tester ]]
    * Run tests on channel
 
