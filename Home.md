@@ -17,7 +17,7 @@ Further information about this gem can be found in this Wiki.
   * [[ Sources | Sources ]]
   * [[ Staging | Staging ]]
 
-##Plugins
+## Plugins
 
  * [[ Core ]]
    * Configure
